@@ -16,7 +16,10 @@
         <table>
 
           <tr>
-            <th><h3>Table of Contents</h3></th>
+            <th>
+              <h3><!-- Table of Contents -->
+              </h3>
+            </th>
           </tr>
           <tr>
             <td><a href="#Abstract">Abstract</td>
@@ -25,7 +28,7 @@
             <td><a href="#Introduction">Introduction</td>
           </tr>
           <tr>
-            <td><a href="#Analysis and discussion">Analysis and discussion</td>
+            <td><a href="#Analysis">Analysis and discussion</td>
           </tr>
            <tr>
             <td><a href="#Summary">Summary</td>
@@ -61,14 +64,14 @@
    p.ex1 {
       margin-left: 250px;
       }
-        <meta name="viewport" content="width=device-width, initial-scale=1"
-        <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" 
+        href="https://www.w3schools.com/w3css/4/w3.css">
       <style>
         .mySlides {display:none;}
       </style>
-  <style>
     <body style="background-color:#FFFFFF;margin-left:50px;">
-  </style>
+ 
       <hr>
       <h3 id="Abstract">Abstract</h3>
       <hr>
@@ -107,7 +110,7 @@
       </pre>
     </p>
       <hr>
-      <h3 id="Analysis and discussion">Analysis and discussion</h3>
+      <h3 id="Analysis">Analysis and discussion</h3>
       <hr>
            <p class="ex1">
       <pre>
@@ -181,7 +184,7 @@
       </pre>
 
         <hr>
-      <h3 id="Analysis and discussion">Analysis and discussion</h3>
+      <h3 id="Summary">Summary</h3>
       <hr>
            <p class="ex1">
       <pre>
@@ -318,7 +321,7 @@
   function displayTotalWordCount() {
     // Calculate word count for each section and accumulate the total
     const IntroductionCount = displayWordCount("Introduction");
-    const AnalysisCount = displayWordCount("Analysis and discussion");
+    const AnalysisCount = displayWordCount("Analysis");
     // Calculate the sum of all selected sections
     const totalWordCount = IntroductionCount + AnalysisCount;
     // Display the total word count
