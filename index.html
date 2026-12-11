@@ -270,6 +270,25 @@
   }
   // Run the function for specific sections and display total count when the page loads
   window.onload = displayTotalWordCount;
+
+    function displayTotalWordCount() {
+
+    const IntroductionCount = displayWordCount("IntroductionText");
+    const AnalysisCount = displayWordCount("AnalysisText");
+    const SummaryCount = displayWordCount("SummaryText");
+
+    const totalWordCount =
+        IntroductionCount +
+        AnalysisCount +
+        SummaryCount;
+
+    document.getElementById("totalWordCount").innerText =
+        `Total word count: ${totalWordCount}`;
+}
+
+window.addEventListener('load', displayTotalWordCount);
 </script>
   
 </html>
+
+
