@@ -268,7 +268,7 @@
     const AnalysisCount = displayWordCount("AnalysisText");
     const SummaryCount = displayWordCount("SummaryText");
     // Calculate the sum of all selected sections
-    const totalWordCount = IntroductionCount + AnalysisCount;
+    const totalWordCount = IntroductionCount + AnalysisCount + SummaryText;
     // Display the total word count
     document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
   }
