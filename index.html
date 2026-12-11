@@ -28,9 +28,6 @@
             <td><a href="#Analysis and discussion">Analysis and discussion</td>
           </tr>
           <tr>
-            <td><a href="#Summary">Summary</td>
-          </tr>
-          <tr>
             <td><a href="#References">References</td>
           </tr>
         </table>
@@ -178,14 +175,9 @@
         Another limitation is that fact that the burning of hydrogen fuel produces less energy than the use of hydrogen 
         fuel cells. As a result, more fuel may be required to achieve the same operating range, potentially increasing 
         running costs.
-      </pre>
-    
 
-  <hr>
-      <h3 id="Summary">Summary</h3>
-      <hr>
-           <p class="ex1">
-      <pre>
+
+        
         Summary
         
         Hydrogen internal combustion engines represent a promising alternative to conventional diesel engines in 
@@ -320,9 +312,8 @@
     // Calculate word count for each section and accumulate the total
     const IntroductionCount = displayWordCount("Introduction");
     const AnalysisCount = displayWordCount("Analysis and discussion");
-    const SummaryCount = displayWordCount("Summary");
     // Calculate the sum of all selected sections
-    const totalWordCount = IntroductionCount + AnalysisCount + Summary;
+    const totalWordCount = IntroductionCount + AnalysisCount;
     // Display the total word count
     document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
   }
