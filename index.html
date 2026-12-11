@@ -76,7 +76,7 @@
       <h3 id="Abstract">Abstract</h3>
       <hr>
     <p class="ex1">
-      <pre>
+      <p>
         Since the introduction of rail infrastructure, both passengers and cargo have found a way to use it 
         for both short stopping services as well as long haul transport journeys. With an increase in cargo 
         transported aboard trains, it has been growing in efficiency, becoming the most fuel, time, and 
@@ -86,13 +86,14 @@
         
         This article aims to assess whether hydrogen engines can provide an alternative to conventional
         diesel engines.
-      </pre>
+      </p>
     </p>
     <hr>
       <h3 id="Introduction">Introduction</h3>
       <hr>
+      <div id="IntroductionText">
     <p class="ex1">
-      <pre>
+      <p>
         Rail transport is one of the most energy efficient forms of land transportation; however, many 
         railway networks continue to rely on diesel powered locomotives, particularly on non-electrified routes. 
         As concerns over greenhouse gas emissions and fossil fuel consumption continue to grow, the rail 
@@ -107,13 +108,14 @@
         replacement for diesel engines in rail transport. Key factors considered include environmental impact, 
         energy efficiency, fuel storage requirements, and economic feasibility.
 
-      </pre>
+      </p>
     </p>
       <hr>
       <h3 id="Analysis">Analysis and discussion</h3>
       <hr>
+      <div id="AnalysisText">
            <p class="ex1">
-      <pre>
+      <p>
         What is a hydrogen internal combustion engine and how does it work? 
         
         A hydrogen internal combustion engine (H2ICE) is a type of power unit that generates mechanical energy by 
@@ -181,13 +183,16 @@
         Another limitation is that fact that the burning of hydrogen fuel produces less energy than the use of hydrogen 
         fuel cells. As a result, more fuel may be required to achieve the same operating range, potentially increasing 
         running costs.
-      </pre>
+      </p>
+      </div>
 
         <hr>
       <h3 id="Summary">Summary</h3>
       <hr>
+      <div id="SummaryText">
            <p class="ex1">
-      <pre>
+      <p>
+        
         Summary
         
         Hydrogen internal combustion engines represent a promising alternative to conventional diesel engines in 
@@ -205,7 +210,8 @@
         Based on the evidence presented, hydrogen internal combustion engines offer a realistic traditional technology 
         capable ofsupporting the decarbonisation of rail transport while existing infrastructure and engineering expertise are 
         retained.
-      </pre>
+      </p>
+      </div>
           <hr>
       <h3 id="References">References</h3>
       <hr>
@@ -322,6 +328,7 @@
     // Calculate word count for each section and accumulate the total
     const IntroductionCount = displayWordCount("IntroductionText");
     const AnalysisCount = displayWordCount("AnalysisText");
+    const SummaryCount = displayWordCount("SummaryText");
     // Calculate the sum of all selected sections
     const totalWordCount = IntroductionCount + AnalysisCount;
     // Display the total word count
